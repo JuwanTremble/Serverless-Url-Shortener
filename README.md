@@ -1,5 +1,5 @@
 README.md
-Serverless URL Shortener
+<h1>#Serverless URL Shortener</h1>
 
 A serverless API on AWS that turns long URLs into short links, defined with Terraform and deployed through GitHub Actions.
 
